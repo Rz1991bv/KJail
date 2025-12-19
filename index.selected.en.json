@@ -1,0 +1,88 @@
+{
+  "sources": [
+    {
+      "id": "multi.mangaplus",
+      "name": "MANGA Plus",
+      "lang": "multi",
+      "nsfw": 0,
+      "website": "https://mangaplus.shueisha.co.jp"
+    },
+    {
+      "id": "en.asurascans",
+      "name": "Asura Scans",
+      "lang": "en",
+      "nsfw": 0,
+      "website": "https://asuracomic.net"
+    },
+    {
+      "id": "en.batcave",
+      "name": "BatCave",
+      "lang": "en",
+      "nsfw": 0,
+      "website": "https://batcave.biz"
+    },
+    {
+      "id": "en.flamecomics",
+      "name": "Flame Comics",
+      "lang": "en",
+      "nsfw": 0,
+      "website": "https://flamecomics.xyz"
+    },
+    {
+      "id": "en.hivescans",
+      "name": "Hive Scans",
+      "lang": "en",
+      "nsfw": 0,
+      "website": "https://hivetoon.org"
+    },
+    {
+      "id": "en.magusmanga",
+      "name": "Magus Manga",
+      "lang": "en",
+      "nsfw": 0,
+      "website": "https://magustoon.org"
+    },
+    {
+      "id": "en.nyxscans",
+      "name": "Nyx Scans",
+      "lang": "en",
+      "nsfw": 0,
+      "website": "https://nyxscans.com"
+    },
+    {
+      "id": "en.qiscans",
+      "name": "Qi Scans",
+      "lang": "en",
+      "nsfw": 0,
+      "website": "https://qiscans.org"
+    },
+    {
+      "id": "en.readcomiconline",
+      "name": "ReadComicOnline",
+      "lang": "en",
+      "nsfw": 1,
+      "website": "https://readcomiconline.li"
+    },
+    {
+      "id": "en.rizzfables",
+      "name": "Rizz Fables",
+      "lang": "en",
+      "nsfw": 0,
+      "website": "https://rizzfables.com"
+    },
+    {
+      "id": "en.tcbscans",
+      "name": "TCB Scans",
+      "lang": "en",
+      "nsfw": 0,
+      "website": "https://tcbonepiecechapters.com"
+    },
+    {
+      "id": "en.vortexscans",
+      "name": "Vortex Scans",
+      "lang": "en",
+      "nsfw": 0,
+      "website": "https://vortexscans.org"
+    }
+  ]
+}
